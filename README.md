@@ -69,6 +69,12 @@ CoreUI is meant to be the UX game changer. Pure & transparent code is devoid of 
 - [Download the latest release](https://github.com/coreui/coreui-free-react-admin-template/archive/refs/heads/main.zip)
 - Clone the repo: `git clone https://github.com/coreui/coreui-free-react-admin-template.git`
 
+# ◈ Nexora — Inventory Management System
+
+🚀 **Live Demo:** [View Nexora Live](https://inventory-management-system-tau-blond.vercel.app/)
+
+A modern, responsive inventory management dashboard built with React and Vite.
+
 ### Installation
 
 ``` bash
